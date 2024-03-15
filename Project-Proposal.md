@@ -1,7 +1,9 @@
-Abstract
+## Abstract
 Medy-Tech is a revolutionary web application designed to address the critical need for timely disease detection, first aid assistance, and seamless connectivity with healthcare professionals. With the increasing prevalence of diseases in both humans and animals. This is a project to help humans and animals to get help without having prior knowledge of medical science. This is a web-based application. In this web application, taking a photo of the injured body part of that animal and human, then the system will automatically detect the diseases or injuries and suggest the necessary first aid. To detect diseases, we will use unsupervised machine learning for image processing. In some cases. this might need pre-processing. Due to some lack of data, the model might not be so accurate. But day by day feeding data to the model can make the model much more accurate.  Besides that, this application will also track the regular health check-ups of animals and humans. As per our plan As technology evolves, Medy-Tech remains committed to continuous improvement, with plans to enhance its disease detection capabilities through regular model upgrades. By harnessing the power of artificial intelligence and machine learning, the application aims to provide users with increasingly accurate and comprehensive diagnostic insights, ensuring timely intervention and better health outcomes.
 
-#### **Introduction**
+<br>
+
+## Introduction
 Many humans and animals suffer from a lot of physical diseases and damage due to many conditions. But as a general individual, we can not find the disease instantly by ourselves. We need to consult a doctor to identify small diseases. On the other hand, sometimes animals also suffer from severe diseases or damages. At some point they need some treatment to survive. Every year a huge number of animals die due to a lack of proper medical treatment and medicine. Again due to lack of proper first aid, many people die before reaching the hospital. But is there no solution to stop it? Well, yes.
  
 This is the right project with many dreams and new possibilities introducing our application Medy-Tech. This is a project that will be able to detect human and animal diseases using images as well as text. Basically, it will be a web application, which will be able to access the camera of the device. Then the application will capture a picture of the affected part of that animal or human. Then it will show us what type of disease or physical damage happens to humans or animals. Besides that, this application will also suggest first aid for the disease. But only first aid is not a solution, that animal or person has to go to the doctor to become fully fit. Would searching for a doctor on Google be the right option at that time? This is the application that will also provide the doctor’s details. Not only provide the doctor’s details but also provide the location of the doctor, mobile number, and educational background. This application will also provide us with the facility to fix an appointment with the doctor.
@@ -12,31 +14,9 @@ Besides that, this system will provide us with a brief detection in the future w
 
 So, Medy.Tech is not a commercial application for users. It is an application to care more about our close ones. To ensure the best for our pets and family. Especially for our pets because they can not talk about themselves.
 
+<br>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Literature Review
+## Literature Review
 In recent times, there have been improvements in how diseases are detected. This is mainly because of better technologies like machine learning and image processing. These advancements are helping us identify different types of animals accurately. It's not just about pets; these technologies are also important for protecting wildlife. Researchers have been using things like CNNs to recognize breeds and object detection models for watching wildlife. This review will look at the existing studies and research done using different methods and discoveries in animal detection, showing how far we've come and what more we can do.
 
 Additionally, these technologies offer practical benefits in veterinary care. The early detection of diseases through image analysis can lead to timely interventions and improved outcomes for pets. Furthermore, the integration of location-based services can facilitate the quick location of nearby veterinary clinics or specialists, ensuring prompt and effective treatment.
@@ -81,249 +61,150 @@ Our study also extends its reach to stray animals, often the unfortunate victims
 Transporting an animal solely for disease detection is a challenge that our technology also addresses. By reducing the need for unnecessary travel, we save valuable time for both the affected animal or human, time that can instead be dedicated to initiating treatment.
 In essence, our model not only aims to revolutionize disease detection but also to bridge the gap between diagnosis and treatment, offering convenience, efficiency, and care for both humans and their beloved animal companions.
 
+<br>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Why This Topic
+## Why This Topic
 One day, my cat named "Golu" caught my attention. I noticed that Golu was walking roughly, and there were numerous cut marks on his body. This sight prompted me to consider how I could 
 address this issue. This concern isn't unique to me; many people cherish their pets deeply. However, sometimes due to a lack of knowledge, people struggle to care for their pets effectively. Additionally, many individuals face accidents regularly, especially within biking communities, resulting in numerous fatalities due to a lack of proper first aid.
 
 All of these challenges should be addressed at some point. To tackle this issue, an idea formed in our minds: to utilize web development technologies alongside machine learning models.
 
+<br>
 
+## Aim
+1. Aid speechless animals in surviving their lives.
+2. Assist the general public in detecting diseases without prior medical knowledge.
+3. Enable fast medical appointments with doctors.
+4. Locate the nearest suitable doctor for a particular illness.
+5. Identify animal breeds.
+6. Provide first aid recommendations for humans and animals.
+7. Display the doctor's essential medical credentials and qualifications.
+8. Enable emergency calls to the doctor.
 
+<br>
 
+## Application in Real Life
+1. Human and animal disease detection using image
+2. Human and animal disease detection using text input.
+3. This ML model can be used in the future for many other purposes.
+4. Detecting animal breeds.
+5. Can get suggestions for first aid for humans and animals.
+6. Can get suggestions of closed-located doctors.
+7. Show the doctor’s necessary medical approval and degrees.
+8. Can call the doctor for help.
+9. Fixing appointments with the doctor.
+10. Different login and signup systems for general users and doctors 
 
+<br>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Aim
-Aid speechless animals in surviving their lives.
-Assist the general public in detecting diseases without prior medical knowledge.
-Enable fast medical appointments with doctors.
-Locate the nearest suitable doctor for a particular illness.
-Identify animal breeds.
-Provide first aid recommendations for humans and animals.
-Display the doctor's essential medical credentials and qualifications.
-Enable emergency calls to the doctor.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Application in Real Life
-Human and animal disease detection using image
-Human and animal disease detection using text input.
-This ML model can be used in the future for many other purposes.
-Detecting animal breeds.
-Can get suggestions for first aid for humans and animals.
-Can get suggestions of closed-located doctors.
-Show the doctor’s necessary medical approval and degrees.
-Can call the doctor for help.
-Fixing appointments with the doctor.
-Different login and signup systems for general users and doctors 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Tools 
+## Tools 
+<li>
 Frontend Development: Html, CSS, React Js, Bootstrap 5, Tailwind CSS. 
 Html is the structure of every website, where CSS is the beauty of the web application. In this case we are using Bootstrap 5 and Tailwind CSS as CSS framework to simplify our work. We are using React Js to make our website faster and the load time minimum.
+</li>
+<br>
+<li>
 Backend Development: Node Js, Express Js.
 Node. js is an open-source, cross-platform JavaScript runtime environment and library for running web applications outside the client's browser. On the other hand, Express is a node js web application framework that provides broad features for building web and mobile applications. It is used to build a single page, multipage, and hybrid web application. It's a layer built on the top of the Node js that helps manage servers and routes.
+</li>
+<br>
+<li>
 Database: MongoDB, Mongoose
 	MongoDB is a document database to store structured or unstructured data. It uses a JSON-like format to store documents. Mongoose is a MongoDB object modeling tool which provides a uniform API for accessing databases.
-
-
+</li>
+<br>
+<li>
 ML Modeling: Flask, Tensorflow.Js
 Flask is a Python-based open-source web application framework that enables developers to build web applications rapidly and efficiently. We will use flask as a backend framework to develop models in python. TensorFlow.js can be used to develop models for various tasks, including natural language processing, image recognition, handwriting recognition etc. As our website’s backend in javascript. We will convert our python model into a javascript model using TensorFlow.js.
+</li>
 
+<br>
 
+## Project Plan: Database(Tentative)
+<img src="../../MedyTech/src/assets/database.png">
 
+<br>
 
+## Projected timeline: (Tentative)
 
-Project Plan: Database(Tentative)
+<li>
 
+### Week 1: Login & Signup & Homepage
+Create UI. <br>
+Create a backend. <br>
+Create Database and required tables. <br>
+</li>
 
+<li>
 
+### Week 2: Doctor Dashboard &  User Dashboard
+Create UI. <br>
+Create a backend. <br>
+Create Database and required tables. <br>
+</li>
 
+<li>
 
+### Week 3: Other Pages & Appointment Setup
+Pet Dashboard. <br>
+About & Contact pages. <br>
+Disease timeline pages. <br>
+Implement an appointment scheduling system. <br>
+</li>
 
+<li>
 
+### Week 4: Disease Detection (Text Input) & First Aid Suggestions
+Implement text input for disease detection. <br>
+Develop UI for text input. <br>
+Integrate text input with the backend. <br>
+Research and compile first aid information. <br>
+Implement logic for suggesting first aid. <br>
+</li>
 
+<li>
 
-Projected timeline: (Tentative)
-Week 1: Login & Signup & Homepage
-Create UI.
-Create a backend.
-Create Database and required tables.
+### Week 5: Doctor Suggestions and Location
+Research and integrate a service for suggesting nearby doctors. <br>
+Implement UI for displaying doctor suggestions. <br>
+Implement integration with maps API for showing doctor's location. <br>
+</li>
 
-Week 2: Doctor Dashboard &  User Dashboard
-Create UI.
-Create a backend.
-Create Database and required tables.
+<li>
 
-Week 3: Other Pages & Appointment Setup
-Pet Dashboard.
-About & Contact pages. 
-Disease timeline pages.
-Implement an appointment scheduling system.
+### Week 6: Disease Detection (Image)
+Develop image processing for disease detection model. <br>
+Develop UI for image input. <br>
+Week 7: Disease Detection (Image) <br>
+Implement image processing for disease detection. <br>
+Develop UI for image input. <br>
+Integrate image processing with the backend. <br>
+</li>
 
-Week 4: Disease Detection (Text Input) & First Aid Suggestions
-Implement text input for disease detection.
-Develop UI for text input.
-Integrate text input with the backend.
-Research and compile first aid information.
-Implement logic for suggesting first aid.
+<li>
 
+### Week 8: Disease Detection (Image) & Authentication
+Implement image processing for disease detection. <br>
+Ensure security measures are implemented. <br>
+</li>
 
-Week 5: Doctor Suggestions and Location
-Research and integrate a service for suggesting nearby doctors.
-Implement UI for displaying doctor suggestions.
-Implement integration with maps API for showing doctor's location.
+<br>
 
-
-Week 6: Disease Detection (Image)
-Develop image processing for disease detection model.
-Develop UI for image input.
-Week 7: Disease Detection (Image)
-Implement image processing for disease detection.
-Develop UI for image input.
-Integrate image processing with the backend.
-
-Week 8: Disease Detection (Image) & Authentication
-Implement image processing for disease detection.
-Ensure security measures are implemented.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Conclusion:
+## Conclusion:
 In summary, animal disease prediction is a crucial field that utilizes technology to enhance animal health, well-being, and productivity. The ability to predict diseases before symptoms appear benefits animals, humans and the wider community by managing and preventing illnesses. Recent advancements in animal disease detection, particularly through machine learning and deep learning algorithms, have improved the analysis of complex data, prediction of disease outbreaks, and creation of accurate diagnostic models. This innovation ultimately improves animal health, reduces economic losses, and ensures global health security for the community. Medy-Tech, a Machine Learning-based web application in health and zoology, offers  detection of disease using images and text input, identifying animal breeds, suggesting first aid, locating nearby doctors, and facilitating direct communication with them. It potentates the ability to define diseases in various animals, even without medical expertise, allows users to administer timely first aid and swiftly connect with doctors using Google Maps, minimizing time wastage.
 
 In conclusion, the integration of advanced technology, data science, and medical support in the Medy-Tech project marks a significant step towards comprehensive and accessible healthcare solutions benefiting both humans and animals as the broader community. This innovation not only enhances animal health but also contributes to economic stability and global health security.
 
+<br>
 
-
-
-
-
-
-
-
-
-Contribution
+## Contribution
 Shadman Ahmad Abeer: Abstract, Introduction, Why this topic, Database
 Tasin Ahmad: Aim, Tools, Project timeline, Conclusion.
 Asma Omar: Literature Review, References.
 
+<br>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-References:
+## References:
 
 [1] E.Hennessey, M.D.Fazio, R.Hennessey and N.Cassel, “Artificial intelligence in veterinary diagnostic imaging.”  2022. [Online] Available: https://onlinelibrary.wiley.com/doi/epdf/10.1111/vru.13163
 
@@ -343,37 +224,29 @@ https://www.irjmets.com/uploadedfiles/paper/issue_11_november_2023/46372/final/f
 [10] Keyvan Asefpour Vakilian, Jafar Massah: ‘’ An artificial neural network approach to identify fungal diseases (Cucumis ‘sativus L.) plants using  digital image processing’’, 2013.
 [11] A.A.Khan, A.A.Laghari and S.Awan, “[Machine Learning in Computer Vision](https://doi.org/10.4108/EAI.21-4-2021.169418)”, 2021. [Online] available: https://www.paperdigest.org/paper/?paper_id=doi.org_10.4108_eai.21-4-2021.169418
 
+<br>
 
+## Appendix 
+1. Machine Learning(ML)- Machine learning (ML) is a branch of [artificial intelligence (AI)](https://www.ibm.com/topics/artificial-intelligence) and computer science that focuses on using data and algorithms to enable AI to imitate the way that humans learn, gradually improving its accuracy.
 
+2. A support vector machine (SVM) - a machine learning algorithm that uses supervised learning models to solve complex classification, regression, and outlier detection problems by performing optimal data transformations
 
+3. Neural Network (NN)- a type of machine learning process, called deep learning, that uses interconnected nodes or neurons in a layered structure that resembles the human brain.
 
+4. Supervised data- Supervised learning is a category of machine learning that uses labeled datasets to train algorithms to predict outcomes and recognize patterns
 
+5. Unsupervised data - a type of machine learning that learns from data without human supervision.
 
+6. Pulmonary -relating to the lungs
 
+7. Canine - relating to or[ resembling](https://www.google.com/search?client=safari&sca_esv=941af24518045317&rls=en&sxsrf=ACQVn085jbaitt57wS1nTmEpjuXyiE7Feg:1710436267803&q=resembling&si=AKbGX_pt4UlL1m2gNC94R_NJDj6SMbocsL5D20SULBmpw4Y7qAMu42qzLnxin-xguBAXDd9vzlPyfq-Mry1QBFbfBH6CmPK-VePXJ1FvUeimc2zVvRtZjX8%3D&expnd=1) a dog or do
 
+8. Lesions - An area of abnormal or damaged tissue caused by injury, infection, or disease.
 
+9. Dermatological - relating to the skin
 
-Appendix 
-Machine Learning(ML)- Machine learning (ML) is a branch of [artificial intelligence (AI)](https://www.ibm.com/topics/artificial-intelligence) and computer science that focuses on using data and algorithms to enable AI to imitate the way that humans learn, gradually improving its accuracy.
+10. Radiologists - medical doctors that specialize in diagnosing and treating injuries and diseases using medical imaging
 
-A support vector machine (SVM) - a machine learning algorithm that uses supervised learning models to solve complex classification, regression, and outlier detection problems by performing optimal data transformations
+11. Diagnosis - the identification of the nature of an illness or other problem by examination of the symptoms.
 
-Neural Network (NN)- a type of machine learning process, called deep learning, that uses interconnected nodes or neurons in a layered structure that resembles the human brain.
-
-Supervised data- Supervised learning is a category of machine learning that uses labeled datasets to train algorithms to predict outcomes and recognize patterns
-
-Unsupervised data - a type of machine learning that learns from data without human supervision.
-
-Pulmonary -relating to the lungs
-
-Canine - relating to or[ resembling](https://www.google.com/search?client=safari&sca_esv=941af24518045317&rls=en&sxsrf=ACQVn085jbaitt57wS1nTmEpjuXyiE7Feg:1710436267803&q=resembling&si=AKbGX_pt4UlL1m2gNC94R_NJDj6SMbocsL5D20SULBmpw4Y7qAMu42qzLnxin-xguBAXDd9vzlPyfq-Mry1QBFbfBH6CmPK-VePXJ1FvUeimc2zVvRtZjX8%3D&expnd=1) a dog or do
-
-Lesions - An area of abnormal or damaged tissue caused by injury, infection, or disease.
-
-Dermatological - relating to the skin
-
-Radiologists - medical doctors that specialize in diagnosing and treating injuries and diseases using medical imaging
-
-Diagnosis - the identification of the nature of an illness or other problem by examination of the symptoms.
-
-Pathology - a branch of medical science that is focused on the study and diagnosis of disease.# # # 
+12. Pathology - a branch of medical science that is focused on the study and diagnosis of disease.# # # 
